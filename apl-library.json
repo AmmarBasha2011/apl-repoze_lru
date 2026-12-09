@@ -1,20 +1,20 @@
 {
-  "name": "repoze_lru",
-  "package": "repoze-lru",
-  "version": "1.0.0",
-  "title": "مكتبة repoze_lru — مكتبة repoze للغة APL للغة APL",
-  "description": "مكتبة repoze للغة APL. كلمات عربية للغة APL تلف حزمة repoze.",
-  "entry": "repoze_lru_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "repoze-lru"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "repoze_lru"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-repoze_lru"
+ "name": "repoze_lru",
+ "package": "repoze-lru",
+ "version": "1.0.0",
+ "title": "مكتبة repoze_lru للغة APL",
+ "description": "مكتبة repoze للغة APL. كلمات عربية للغة APL تلف حزمة repoze.",
+ "entry": "repoze_lru_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "repoze-lru"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "repoze_lru"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-repoze_lru"
 }
